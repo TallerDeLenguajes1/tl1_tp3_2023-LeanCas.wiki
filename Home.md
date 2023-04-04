@@ -1,4 +1,4 @@
-**# ¿Qué es una wiki?¿Para que suele usarse?**
+# **¿Qué es una wiki?¿Para que suele usarse?**
 
 
 * Una wiki es un sitio web colaborativo que permite que varios usuarios creen, editen y publiquen contenido en forma de páginas web. En GitHub, una wiki se utiliza para crear documentación, tutoriales y guías para un proyecto específico.
